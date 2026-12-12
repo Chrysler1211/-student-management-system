@@ -1,4 +1,4 @@
-> **📝 Before publishing:** replace every placeholder — repository URL (`[YOUR-USERNAME]/[YOUR-REPO]`), badge links, screenshots, author/contact info, and the license. Search for `TODO` and `[YOUR-` to find them all, then delete this note.
+
 
 # Student Management System API
 
@@ -37,9 +37,6 @@
 ## 📌 Project Overview
 
 The Student Management System API is a RESTful backend that handles student registration, authentication, and academic records. Students sign up, log in, and view their own courses, grades, and GPA; administrators manage student accounts, the course catalogue, and enrollments. It is aimed at schools and training programs that need a clean, well-tested API foundation, and doubles as a reference implementation of FastAPI with SQLAlchemy 2.0, Pydantic v2, and JWT role-based access control.
-
-![Swagger UI screenshot](docs/images/swagger-ui.png)
-*<!-- TODO: replace with a real screenshot of the /docs page (this image does not exist yet) -->*
 
 ---
 
@@ -422,15 +419,15 @@ For larger changes, please open an issue first to discuss the approach.
 ## 📄 License
 
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-<!-- TODO: update with your chosen license and add a LICENSE file -->
+
 
 ---
 
 ## 💬 Acknowledgements / Contact
 
-**Author:** [YOUR-NAME]
-**GitHub:** [@YOUR-USERNAME](https://github.com/[YOUR-USERNAME])
-**Email:** [YOUR-EMAIL]
-<!-- TODO: update with your contact details and optional LinkedIn/portfolio links -->
+**Author:** [Chrysler Abanto]
+**GitHub:** [@chrysler1211](https://github.com/[chrysler1211])
+**Email:** [chrysler.clarence19@gmai.com]
+
 
 Built with [FastAPI](https://fastapi.tiangolo.com/), [SQLAlchemy](https://www.sqlalchemy.org/), and [Pydantic](https://docs.pydantic.dev/).
